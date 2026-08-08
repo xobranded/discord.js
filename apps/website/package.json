@@ -91,7 +91,7 @@
 		"cpy-cli": "^7.0.0",
 		"cross-env": "^10.1.0",
 		"eslint": "^9.39.4",
-		"eslint-config-neon": "^0.3.2",
+		"eslint-config-neon": "^0.5.4",
 		"eslint-formatter-pretty": "^7.0.0",
 		"git-describe": "^4.1.1",
 		"postcss": "^8.5.8",
@@ -103,7 +103,8 @@
 		"tailwindcss": "^4.2.2",
 		"tailwindcss-react-aria-components": "^2.0.1",
 		"turbo": "^2.8.21",
-		"typescript": "~5.9.3",
+		"typescript": "npm:@typescript/typescript6@~6.0.2",
+		"typescript-native": "npm:typescript@~7.0.2",
 		"vercel": "^50.37.3",
 		"wrangler": "^4.78.0"
 	},

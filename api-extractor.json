@@ -119,11 +119,11 @@
 				"newLine": "lf",
 				"noEmitHelpers": true,
 				"outDir": "dist",
+				"rootDir": "./src",
 				"removeComments": false,
 				"sourceMap": true,
 
 				// Interop Constraints
-				"esModuleInterop": false,
 				"forceConsistentCasingInFileNames": true,
 				"isolatedModules": true,
 
@@ -238,7 +238,7 @@
 		 * SUPPORTED TOKENS: <projectFolder>, <packageName>, <unscopedPackageName>
 		 * DEFAULT VALUE: "<projectFolder>/dist/<unscopedPackageName>.d.ts"
 		 */
-		"untrimmedFilePath": "<projectFolder>/dist-docs/index.d.ts"
+		"untrimmedFilePath": "<projectFolder>/docs/rollup/index.d.ts"
 
 		/**
 		 * Specifies the output path for a .d.ts rollup file to be generated with trimming for an "alpha" release.
